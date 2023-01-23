@@ -1,5 +1,3 @@
-## Backup
-
 ### Arguments
 
 List of available arguments that can be passed when running `IntuneCD-startbackup`.
