@@ -43,3 +43,11 @@ Above, it is assumed that the main branch of the repository is protected so that
 
 [^1]: Only Apple Business Manager and Windows Autopilot profiles are backed up.
 [^2]: Only Windows Autopilot profiles are created.
+
+## Good to know
+
+When this tool tries to update configurations, it matches the display name. Therefore, the display name from DEV must match in PROD.
+
+## Current known limitations
+
+Updating Windows Update Rings configurations is currently not supported, the tool can however create update rings if they don't exist.
