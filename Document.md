@@ -78,6 +78,17 @@ This is an introduction
 [Windows Applications.md](./Applications/Windows/Windows%20Applications.md) 
 ```
 
+## Run Documentation in a pipeline
+
+This step should be added to the backup pipeline to make sure the markdown document is updated when configurations changes. By default it writes to the README.md file in the repo, you can change this with the `-o` option. 
+
+```yaml
+- script: IntuneCD-startdocumentation -t $(TENANT_NAME) -i 'This is a demo introduction'
+  env:
+    REPO_DIR: $(REPO_DIR)
+  displayName: Run IntuneCD documentation
+```
+
 ## Example document
 
 This is how the generated documentation looks like,

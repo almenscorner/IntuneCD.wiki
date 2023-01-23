@@ -58,3 +58,57 @@ In the example below, since it is run from the terminal interactively, the `-i` 
 ```shell
 IntuneCD-startbackup -i -p /tmp/IntuneBackup -o yaml
 ```
+
+## Run Backup in a pipeline
+
+In the example pipeline below, the backup is running with the parameters `-m 1` (standalone mode) and `-o yaml` (output configurations in yaml format). If you are running this in DEV -> PROD mode, remove -m and add DEV_ in front of all env: variables except for REPO_DIR. CLIENT_SECRET should be added as a secret variable.
+
+### DEV env variables
+
+```yaml
+  env:
+    REPO_DIR: $(REPO_DIR)
+    DEV_TENANT_NAME: $(TENANT_NAME)
+    DEV_CLIENT_ID: $(CLIENT_ID)
+    DEV_CLIENT_SECRET: $(CLIENT_SECRET)
+```
+
+```yaml
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  REPO_DIR: $(Build.SourcesDirectory)
+  TENANT_NAME: example.onmicrosoft.com
+  CLIENT_ID: xxxxxxxx-xxxxx-xxxx-xxxx-xxxxxxxxxxxx
+
+steps:
+
+- checkout: self
+  persistCredentials: true
+
+- script: pip3 install IntuneCD
+  displayName: Install IntuneCD
+
+- script: |
+      git config --global user.name "devopspipeline"
+      git config --global user.email "devopspipeline@azuredevops.local"
+  displayName: Configure Git
+
+- script: IntuneCD-startbackup -m 1 -o yaml
+  env:
+    REPO_DIR: $(REPO_DIR)
+    TENANT_NAME: $(TENANT_NAME)
+    CLIENT_ID: $(CLIENT_ID)
+    CLIENT_SECRET: $(CLIENT_SECRET)
+  displayName: Run IntuneCD backup
+
+- script: |
+    export branch_name=configs-`date +'%Y-%m-%d-%H-%M'`
+    cd $(REPO_DIR)
+    git checkout -b $branch_name
+    git add --all
+    git commit -m "Updated configurations"
+    git push --set-upstream origin $branch_name
+  displayName: Commit changes
+```
