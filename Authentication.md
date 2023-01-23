@@ -4,6 +4,17 @@ When using client credentials to authenticate, the environment variables for `TE
 
 If the mode is set to 0 (default), add the tenant to the environment varibale as well, for example `DEV_CLIENT_ID`.
 
+When using `--localauth`, the JSON provided must have the following format,
+```json
+{
+    "params":{
+        "TENANT_NAME": "",
+        "CLIENT_ID": "",
+        "CLIENT_SECRET": ""
+    }
+}
+```
+
 ## Certificate
 
 You can choose to authenticate with a certificate uploaded to your Azure AD App Registration by adding the `-c` parameter. In addition you must set ENV variables for `KEY_FILE` and specify the path to the private key of the certificate, and, `THUMBPRINT` and specify the thumbprint of the certificate added to the app registration. If using this option, do not specify the `-m` parameter.
