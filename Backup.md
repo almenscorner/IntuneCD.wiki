@@ -2,7 +2,7 @@
 
 List of available arguments that can be passed when running `IntuneCD-startbackup`.
 | Argument | Description |
-|:--------:|:------------|
+|:---------|:------------|
 |-o, --output|The format backups will be saved as, valid options are `json` or `yaml`. Default is json|
 |-p, --path|The path to which the configurations will be saved|
 |-m, --mode|The mode in which the script is run,<br>0 = devtoprod (backup from dev -> update to prod) uses os.environ `DEV_TENANT_NAME, DEV_CLIENT_ID, DEV_CLIENT_SECRET`<br>1 = standalone (backup from prod) uses os.environ `TENANT_NAME, CLIENT_ID,CLIENT_SECRET`|
@@ -49,4 +49,12 @@ When a backup is performed, the configurations will be saved using the following
         Shell
             - Script Data
     - Settings Catalog
+```
+
+## Run Backup locally
+
+In the example below, since it is run from the terminal interactively, the `-i` argument is used for interactive authentication. Additionally, the backup's output will be in YAML format instead of JSON as specified in `-o`.
+
+```shell
+IntuneCD-startbackup -i -p /tmp/IntuneBackup -o yaml
 ```
