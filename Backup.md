@@ -1,4 +1,4 @@
-### Arguments
+## Arguments
 
 List of available arguments that can be passed when running `IntuneCD-startbackup`.
 | Argument | Description |
@@ -13,7 +13,7 @@ List of available arguments that can be passed when running `IntuneCD-startbacku
 |-f, --frontend|Set the frontend URL to update with configuration count and backup stream. Requires os.environ `API_KEY`|
 |-ap, --autopilot|If set to True, a record of autopilot devices will be saved|
 
-### Folder structure
+## Folder structure
 
 When a backup is performed, the configurations will be saved using the following folder structure in the path specified in `-p`:
 ```
