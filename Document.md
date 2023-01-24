@@ -89,6 +89,38 @@ This step should be added to the backup pipeline to make sure the markdown docum
   displayName: Run IntuneCD documentation
 ```
 
+## Convert to PDF
+
+While IntuneCD does not support converting the markdown files to PDF by itself, there are third party tools available for converting MD to PDF.
+
+One example which has been used by others is [md-to-pdf](https://www.npmjs.com/package/md-to-pdf).
+
+If you decide to try md-to-pdf, an example configurtaion for making the generated PDF look better is provided below,
+
+```json
+{
+    "stylesheet" : "https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/2.10.0/github-markdown.min.css",
+    "css": ".page-break { page-break-after: always; } .markdown-body { font-size: 14px; } .markdown-body table td, .markdown-body table th { word-break: break-all; width: 500px; } .markdown-body table td { table-layout: fixed; } .markdown-body table tr { page-break-inside: avoid; }",
+    "body_class": "markdown-body",
+    "marked_options": {
+        "headerIds": false,
+        "smartypants": false
+    },
+    "pdf_options": {
+        "format": "A4",
+        "margin": "10mm",
+        "printBackground": false,
+        "timeout": 0
+    },
+    "stylesheet_encoding": "utf-8"
+}
+```
+
+You can use the above configuration by saving it as a JSON file and then running md-to-pdf like this:
+```shell
+cat file.md | md-to-pdf --config-file path/to/config.json > path/to/output.pdf
+```
+
 ## Example document
 
 This is how the generated documentation looks like,
