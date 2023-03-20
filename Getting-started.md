@@ -2,7 +2,7 @@
 
 ### Azure AD App Registration permissions
 
-Before using this tool, create an app registation in Azure AD with the following application permissions granted.
+Before using this tool, create an app registration in Azure AD with the following application permissions granted.
 
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All

@@ -33,11 +33,17 @@ This is an introduction
 
 ## File index 
 
+[index.md](./index.md) 
+
 [Filters.md](./Filters/Filters.md) 
 
 [Apple VPP Tokens.md](./Apple%20VPP%20Tokens/Apple%20VPP%20Tokens.md) 
 
 [Configuration Profiles.md](./Device%20Configurations/Configuration%20Profiles.md) 
+
+[Enrollment Configurations.md](./Enrollment%20Configurations/Enrollment%20Configurations.md) 
+
+[Custom Attributes.md](./Custom%20Attributes/Custom%20Attributes.md) 
 
 [Conditional Access.md](./Conditional%20Access/Conditional%20Access.md) 
 
@@ -52,6 +58,8 @@ This is an introduction
 [Apple Push Notification.md](./Apple%20Push%20Notification/Apple%20Push%20Notification.md) 
 
 [App Configuration.md](./App%20Configuration/App%20Configuration.md) 
+
+[Device Management Settings.md](./Device%20Management%20Settings/Device%20Management%20Settings.md) 
 
 [App Protection.md](./App%20Protection/App%20Protection.md) 
 
@@ -80,7 +88,7 @@ This is an introduction
 
 ## Run Documentation in a pipeline
 
-This step should be added to the backup pipeline to make sure the markdown document is updated when configurations changes. By default it writes to the README.md file in the repo, you can change this with the `-o` option. 
+This step should be added to the backup pipeline to make sure the Markdown document is updated when configurations change. By default, it writes to the README.md file in the repo, you can change this with the `-o` option. 
 
 ```yaml
 - script: IntuneCD-startdocumentation -t $(TENANT_NAME) -i 'This is a demo introduction'
@@ -95,7 +103,7 @@ While IntuneCD does not support converting the markdown files to PDF by itself, 
 
 One example which has been used by others is [md-to-pdf](https://www.npmjs.com/package/md-to-pdf).
 
-If you decide to try md-to-pdf, an example configurtaion for making the generated PDF look better is provided below,
+If you decide to try md-to-pdf, an example configuration for making the generated PDF look better is provided below,
 
 ```json
 {

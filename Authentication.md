@@ -2,7 +2,7 @@
 
 When using client credentials to authenticate, the environment variables for `TENANT_NAME`, `CLIENT_ID` and client `CLIENT_SECRET` be set or a JSON must be provided.
 
-If the mode is set to 0 (default), add the tenant to the environment varibale as well, for example `DEV_CLIENT_ID`.
+If the mode is set to 0 (default), add the tenant to the environment variable as well, for example `DEV_CLIENT_ID`.
 
 When using `--localauth`, the JSON provided must have the following format,
 ```json
@@ -23,4 +23,4 @@ Additional information can be found [here](https://learn.microsoft.com/en-us/azu
 
 ## Interactive
 
-If you are running the tool interactivly and want to authenticate with your own account, add the `-i` parameter. When the tool is run a browser window will open asking you to authenticate. If using this option, do not specify the `-m` parameter. If using interactive mode, a Web Redirect URI needs to be added to the app registation with the value `http://localhost`.
+If you are running the tool interactively and want to authenticate with your own account, add the `-i` parameter. When the tool is run a browser window will open asking you to authenticate. If using this option, do not specify the `-m` parameter. If using interactive mode, a Web Redirect URI needs to be added to the app registration with the value `http://localhost`.
