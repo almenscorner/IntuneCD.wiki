@@ -12,6 +12,7 @@ List of available arguments that can be passed when running `IntuneCD-startupdat
 |-r, --report|When this parameter is set, no updates are pushed to Intune but the change summary is pushed to the frontend|
 |-e, --exclude|List of objects to exclude from the update, separated by space. Available options are: <ul><li>assignments</li><li>AppConfigurations</li><li>AppProtection</li><li>Compliance</li><li>NotificationTemplate</li><li>Profiles</li><li>AppleEnrollmentProfile</li><li>WindowsEnrollmentProfile</li><li>EnrollmentStatusPage</li><li>Filters</li><li>Intents</li><li>ProactiveRemediation</li><li>PowershellScripts</li><li>ShellScripts</li><li>ConfigurationPolicies</li><li>ConditionalAccess</li><li>DeviceManagementSettings</li><li>CustomAttributes</li></ul>|
 |-f, --frontend|Set the frontend URL to update with configuration changes and update stream. Requires os.environ `API_KEY`|
+|--remove|When this parameter is set, configurations in Intune that are not in the backup are removed|
 
 ## Run Update locally
 
