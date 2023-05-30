@@ -11,6 +11,7 @@ List of available arguments that can be passed when running `IntuneCD-startdocum
 |-m, --maxlength|Maximum length of the configuration value, values with a higher count will be displayed with "Value too long to display"|
 |-s, --split|Split the documentation into multiple files and create index.md in the configpath directory with a list of all files|
 |-c, --cleanup|If set, will remove all table rows with an empty value|
+|-d, --decode|If set, will decode all base64 encoded values|
 
 ## Run Documentation locally
 
