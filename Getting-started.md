@@ -7,6 +7,7 @@ Before using this tool, create an app registration in Azure AD with the followin
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All
 - DeviceManagementServiceConfig.ReadWrite.All
+- DeviceManagementManagedDevices.ReadWrite.All
 - Group.Read.All
 - Policy.Read.All
 - Policy.ReadWrite.ConditionalAccess
