@@ -24,7 +24,7 @@ IntuneCD-startdocumentation -p /tmp/IntuneBackup -s -i "This is an introduction"
 The index.md file that was created in "/tmp/IntuneBackup" looks like below,
 
 ```markdown
-# MEM Documentation 
+# Intune Documentation 
 
 This is an introduction
 
