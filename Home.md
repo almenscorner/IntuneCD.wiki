@@ -44,6 +44,9 @@ Above, it is assumed that the main branch of the repository is protected so that
 | Powershell Scripts                   |   :tada:    | :tada:  |  :tada:  |   :tada:    | :tada:      |                                                                                                                                                           |
 | Settings Catalog Policies            |   :tada:    | :tada:  |  :tada:  |   :tada:    |             |                                                                                                                                                           |
 | Enrollment Configurations            |   :tada:    | :tada:  |  :tada:  |   :tada:    | :tada:      | Enrollment platform restrictions</br>Enrollment device limit</br>Windows Hello For Business                                                               |
+| Windows Driver Updates            |   :tada:    | :tada:  |  :tada:  |   :tada:    |   :tada:          |
+| Windows Feature Updates            |   :tada:    | :tada:  |  :tada:  |   :tada:    |   :tada:          |
+| Windows Quality Updates            |   :tada:    | :tada:  |  :tada:  |   :tada:    |   :tada:          | 
 
 [^1]: Only Apple Business Manager and Windows Autopilot profiles are backed up.
 [^2]: Only Windows Autopilot profiles are created.
