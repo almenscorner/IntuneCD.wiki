@@ -14,6 +14,7 @@ List of available arguments that can be passed when running `IntuneCD-startbacku
 |--intunecdmonitor|When this parameter is set, the script is run in the IntuneCDMonitor context|
 |--prefix|When set, only backs up configurations whose name starts with the configured prefix|
 |-ap, --autopilot|If set to True, a record of autopilot devices will be saved|
+|--append-id|When set, the id of the configuration will be appended to the name of the exported file|
 
 ## Folder structure
 
