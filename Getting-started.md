@@ -11,6 +11,7 @@ Before using this tool, create an app registration in Azure AD with the followin
 - Group.Read.All
 - Policy.Read.All
 - Policy.ReadWrite.ConditionalAccess
+- Application.Read.All
 
 ### Installing
 
