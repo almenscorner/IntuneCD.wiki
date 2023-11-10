@@ -4,6 +4,7 @@
 
 Before using this tool, create an app registration in Azure AD with the following application permissions granted.
 
+#### Intune
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All
 - DeviceManagementServiceConfig.ReadWrite.All
@@ -12,6 +13,16 @@ Before using this tool, create an app registration in Azure AD with the followin
 - Policy.Read.All
 - Policy.ReadWrite.ConditionalAccess
 - Application.Read.All
+
+#### Entra
+- Domain.ReadWrite.All
+- Policy.ReadAll
+- Policy.ReadWrite.AuthenticationFlows
+- Policy.ReadWrite.AuthenticationMethod
+- Policy.ReadWrite.Authorization
+- Policy.ReadWrite.DeviceConfiguration
+- Policy.ReadWrite.ExternalIdentities
+- Policy.ReadWrite.SecurityDefaults
 
 ### Installing
 
