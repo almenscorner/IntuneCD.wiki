@@ -2,7 +2,7 @@
 
 ### Entra ID App Registration permissions
 
-Before using this tool, create an app registration in Azure AD with the following application permissions granted.
+Before using this tool, create an app registration in Entra ID with the following application permissions granted.
 
 #### Intune
 - DeviceManagementApps.ReadWrite.All
