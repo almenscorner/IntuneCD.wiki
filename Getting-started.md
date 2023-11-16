@@ -1,6 +1,6 @@
 ## Getting Started
 
-### Azure AD App Registration permissions
+### Entra ID App Registration permissions
 
 Before using this tool, create an app registration in Azure AD with the following application permissions granted.
 
