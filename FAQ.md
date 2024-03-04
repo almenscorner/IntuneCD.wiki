@@ -12,5 +12,5 @@ Another option is to setup [IntuneCD Monitor](https://github.com/almenscorner/in
 
 ***
 
-### Q: I do not want IntuneCD to always install the latest version in my automated backup, can I lock the version I want to run until I'm ready to upgrade?
+#### Q: I do not want IntuneCD to always install the latest version in my automated backup, can I lock the version I want to run until I'm ready to upgrade?
 **A:** Yes, when running the `pip install` just add the version you want to always run, `pip install IntuneCD==x.x.x`.
