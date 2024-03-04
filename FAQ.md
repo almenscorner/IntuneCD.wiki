@@ -14,3 +14,7 @@ Another option is to setup [IntuneCD Monitor](https://github.com/almenscorner/in
 
 #### Q: I do not want IntuneCD to always install the latest version in my automated backup, can I lock the version I want to run until I'm ready to upgrade?
 **A:** Yes, when running the `pip install` just add the version you want to always run, `pip install IntuneCD==x.x.x`.
+
+***
+#### Q: When using the `--audit` argument, the overall commit which includes all changes not detected by audit logs is committed with the last user in the audit log, how do I change this?
+**A:** Make sure your automation is configuring the git username and email _after_ IntuneCD backup has run. Also make sure to remove `--global` from the git config command to set the username and email locally for the repo.
