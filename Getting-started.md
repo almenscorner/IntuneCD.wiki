@@ -2,9 +2,13 @@
 
 ### Entra ID App Registration permissions
 
-Before using this tool, create an app registration in Entra ID with the following application permissions granted.
+Before running IntuneCD create an app registration in Entra ID
 
-#### Intune
+After creating the App registration -> browse to API permissions -> Click Add Permission -> Click the Microsoft Graph -> Delegated permissions. 
+
+Select each of the following permissions:  
+
+#### To access Intune data:
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All
 - DeviceManagementServiceConfig.ReadWrite.All
@@ -15,7 +19,7 @@ Before using this tool, create an app registration in Entra ID with the followin
 - Policy.ReadWrite.ConditionalAccess
 - Application.Read.All
 
-#### Entra
+#### To access Entra data:
 - Domain.ReadWrite.All
 - Policy.ReadAll
 - Policy.ReadWrite.AuthenticationFlows
@@ -24,6 +28,8 @@ Before using this tool, create an app registration in Entra ID with the followin
 - Policy.ReadWrite.DeviceConfiguration
 - Policy.ReadWrite.ExternalIdentities
 - Policy.ReadWrite.SecurityDefaults
+
+_Make sure to perform all necessary security reviews within your organizations before deploying in production environments_
 
 ### Installing
 
