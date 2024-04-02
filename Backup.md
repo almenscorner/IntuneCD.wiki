@@ -21,6 +21,7 @@ List of available arguments that can be passed when running `IntuneCD-startbacku
 |--scopes|The scopes to use when obtaining an access token interactively separated by space. Only used when using interactive auth. Default is:<br> <ul><li>DeviceManagementApps.ReadWrite.All</li><li>DeviceManagementConfiguration.ReadWrite.All</li><li>DeviceManagementManagedDevices.Read.All</li><li>DeviceManagementServiceConfig.ReadWrite.All</li><li>DeviceManagementRBAC.ReadWrite.All</li><li>Group.Read.All</li><li>Policy.ReadWrite.ConditionalAccess</li><li>Policy.Read.All</li></ul>|
 |-v, --verbose|Prints verbose output|
 |--audit|When set, the script will process the audit data from Intune and commit the changes to the git repo using the name of the user who made the change and the date and time of the change.<br> To configure the amount of days back to get from the audit logs, set the env var `AUDIT_DAYS_BACK` to a number of days.|
+|--token|The authentication token to use for the update if not using an app registration|
 
 ## Folder structure
 
