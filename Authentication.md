@@ -62,3 +62,6 @@ If you are using local auth when running IntuneCD, add this key and tenant id to
 ```
 
 If not using local auth, set `TENANT_ID` and `KEY` as ENV vars.
+
+## Token
+Pass an authentication token during run time. This allows for use of other authentications methods such as Workload Identity federation in Azure DevOps pipelines. Obtain the token and pass it during run time using the `--token` argument.
