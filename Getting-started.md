@@ -4,7 +4,7 @@
 
 Before running IntuneCD create an app registration in Entra ID
 
-After creating the App registration -> browse to API permissions -> Click Add Permission -> Click the Microsoft Graph -> Delegated permissions. 
+After creating the App registration -> browse to API permissions -> Click Add Permission -> Click the Microsoft Graph -> Application permissions. 
 
 Select each of the following permissions:  
 
