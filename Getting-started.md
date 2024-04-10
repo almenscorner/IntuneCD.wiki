@@ -33,7 +33,7 @@ _Make sure to perform all necessary security reviews within your organizations b
 
 ### Installing
 
-IntuneCD is built using Python and requires Python version 3.8 or higher to be installed. To install Python on your device, head over to https://python.org
+IntuneCD is built using Python and requires Python version 3.9 or higher to be installed. To install Python on your device, head over to https://python.org
 
 The tool can run on any platform, and does not require you to have any knowledge of Python.
 
