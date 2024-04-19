@@ -28,6 +28,7 @@ Select each of the following permissions:
 - Policy.ReadWrite.DeviceConfiguration
 - Policy.ReadWrite.ExternalIdentities
 - Policy.ReadWrite.SecurityDefaults
+- Group.ReadWrite.All
 
 _Make sure to perform all necessary security reviews within your organizations before deploying in production environments_
 
