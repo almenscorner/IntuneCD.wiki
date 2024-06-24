@@ -25,6 +25,8 @@ Additional information can be found [here](https://learn.microsoft.com/en-us/azu
 
 If you are running the tool interactively and want to authenticate with your own account, add the `-i` parameter. When the tool is run a browser window will open asking you to authenticate. If using this option, do not specify the `-m` parameter. If using interactive mode, a Mobile and desktop applications Redirect URI need to be added to the app registration with the value `http://localhost`.
 
+Additionally, `TENANT_NAME` and `CLIENT_ID` must be set as environment variables.
+
 ## Entra
 
 Not everything in Entra is using Graph API, some resources are using an internal API to get and update payloads.
