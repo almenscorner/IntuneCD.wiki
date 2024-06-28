@@ -22,6 +22,7 @@ List of available arguments that can be passed when running `IntuneCD-startbacku
 |-v, --verbose|Prints verbose output|
 |--audit|When set, the script will process the audit data from Intune and commit the changes to the git repo using the name of the user who made the change and the date and time of the change.<br> To configure the amount of days back to get from the audit logs, set the env var `AUDIT_DAYS_BACK` to a number of days.|
 |--token|The authentication token to use for the backup if not using an app registration|
+|--exit-on-error|When this parameter is set, IntuneCD will exit on error|
 
 ## Folder structure
 
