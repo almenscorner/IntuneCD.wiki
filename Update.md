@@ -18,6 +18,7 @@ List of available arguments that can be passed when running `IntuneCD-startupdat
 |--scopes|The scopes to use when obtaining an access token interactively separated by space. Only used when using interactive auth. Default is:<br> <ul><li>DeviceManagementApps.ReadWrite.All</li><li>DeviceManagementConfiguration.ReadWrite.All</li><li>DeviceManagementManagedDevices.Read.All</li><li>DeviceManagementServiceConfig.ReadWrite.All</li><li>DeviceManagementRBAC.ReadWrite.All</li><li>Group.Read.All</li><li>Policy.ReadWrite.ConditionalAccess</li><li>Policy.Read.All</li></ul>|
 |-v, --verbose|Prints verbose output|
 |--token|The authentication token to use for the update if not using an app registration|
+|--exit-on-error|When this parameter is set, IntuneCD will exit on error|
 
 ## Run Update locally
 
