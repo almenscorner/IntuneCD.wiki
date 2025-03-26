@@ -19,6 +19,7 @@ List of available arguments that can be passed when running `IntuneCD-startupdat
 |-v, --verbose|Prints verbose output|
 |--token|The authentication token to use for the update if not using an app registration|
 |--exit-on-error|When this parameter is set, IntuneCD will exit on error|
+|--max-workers|Maximum number of concurrent threads when updating, default is 10|
 
 ## Run Update locally
 
@@ -26,6 +27,12 @@ In the example below, since it is run from the terminal interactively, the `-i` 
 
 ```shell
 IntuneCD-startupdate -i -p /tmp/IntuneBackup
+```
+
+Or, using the new style:
+
+```shell
+IntuneCD update -i -p /tmp/IntuneBackup
 ```
 
 ## Run Update in a pipeline
