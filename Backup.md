@@ -76,6 +76,12 @@ In the example below, since it is run from the terminal interactively, the `-i` 
 IntuneCD-startbackup -i -p /tmp/IntuneBackup -o yaml
 ```
 
+Or, using the new style:
+
+```shell
+IntuneCD backup -i -p /tmp/IntuneBackup -o yaml
+```
+
 ## Run Backup in a pipeline
 
 In the example pipeline below, the backup is running with the parameters `-m 1` (standalone mode) and `-o yaml` (output configurations in yaml format). If you are running this in DEV -> PROD mode, remove -m and add DEV_ in front of all env: variables except for REPO_DIR. CLIENT_SECRET should be added as a secret variable.
