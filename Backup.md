@@ -23,6 +23,9 @@ List of available arguments that can be passed when running `IntuneCD-startbacku
 |--audit|When set, the script will process the audit data from Intune and commit the changes to the git repo using the name of the user who made the change and the date and time of the change.<br> To configure the amount of days back to get from the audit logs, set the env var `AUDIT_DAYS_BACK` to a number of days.|
 |--token|The authentication token to use for the backup if not using an app registration|
 |--exit-on-error|When this parameter is set, IntuneCD will exit on error|
+|--max-workers|The maximum number of workers to use when running the backup. If hitting rate limits, reduce this number. If not hitting rate limits, increase this number for faster backups.|
+|--platforms|Configures the platform type to backup configurations for. Default is all, valid options are 'mobile', 'mac' and 'windows' separated by space.|
+|--skip-archive|When set, the script will not move files to archive. Might require manual cleanup.|
 
 ## Folder structure
 
