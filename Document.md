@@ -12,6 +12,8 @@ List of available arguments that can be passed when running `IntuneCD-startdocum
 |-s, --split|Split the documentation into multiple files and create index.md in the configpath directory with a list of all files|
 |-c, --cleanup|If set, will remove all table rows with an empty value|
 |-d, --decode|If set, will decode all base64 encoded values|
+|--split-per-config|If set, will split the documentation per configuration and save resulting MD file in /docs in the configpath directory|
+|--max-workers|Maximum number of concurrent threads when documenting, default is 10. Can only be used with --split-per-config or --split|
 
 ## Run Documentation locally
 
@@ -19,6 +21,12 @@ In the example below, the documentation will be split into multiple markdown fil
 
 ```shell
 IntuneCD-startdocumentation -p /tmp/IntuneBackup -s -i "This is an introduction" -t "example tenant" -m 200 -c
+```
+
+Or, using the new style:
+
+```shell
+IntuneCD document -p /tmp/IntuneBackup -s -i "This is an introduction" -t "example tenant" -m 200 -c
 ```
 
 The index.md file that was created in "/tmp/IntuneBackup" looks like below,
