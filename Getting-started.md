@@ -11,6 +11,7 @@ Select each of the following permissions:
 #### To access Intune data:
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All
+- DeviceManagementScripts.ReadWrite.All
 - DeviceManagementServiceConfig.ReadWrite.All
 - DeviceManagementManagedDevices.ReadWrite.All
 - DeviceManagementRBAC.ReadWrite.All
