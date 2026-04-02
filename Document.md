@@ -140,16 +140,15 @@ cat file.md | md-to-pdf --config-file path/to/config.json > path/to/output.pdf
 ```
 
 
-## This is how generated documentation looks like with --enrich-documentation:
-### Windows 11 - User related configuration settings
-
-#### Assignments
+## Example documentation with --enrich-documentation:
+#### Windows 11 - User related configuration settings
+##### Assignments
 |intent |         target         |filter type|filter name|
 |-------|------------------------|-----------|-----------|
 |Include|AllManagedDevices       |none       |           |
 
 
-#### Basics
+##### Basics
 |     setting      |                                          value                                          |
 |------------------|-----------------------------------------------------------------------------------------|
 |Name              |Windows 11 - User related configuration settings                                         |
@@ -158,7 +157,7 @@ cat file.md | md-to-pdf --config-file path/to/config.json > path/to/output.pdf
 |Technologies      |mdm                                                                                      |
 |Scope tags        |0                                                                                        |
 
-#### Configuration
+##### Configuration
 |                                         Setting                                          |               Value                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |------------------------------------------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**Experience**                                                                            |                                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
@@ -174,17 +173,17 @@ cat file.md | md-to-pdf --config-file path/to/config.json > path/to/output.pdf
 
 <br>
 
-## This is how generated documentation looks like without --enrich-documentation:
-### Windows 11 - User related configuration settings
+## Example documentation without --enrich-documentation:
+#### Windows 11 - User related configuration settings
 **Description:** microsoft 365 apps OneDrive sync Browser Sing-In Hide Chat Icon
 
-## Assignments
+#### Assignments
 
 | intent | target | filter type | filter name |
 |--------|--------|-------------|-------------|
 | Include | AllManagedDevices       | none | |
 
-## Configuration
+#### Configuration
 
 | setting | value |
 |---------|-------|
