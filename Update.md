@@ -7,8 +7,8 @@ List of available arguments that can be passed when running `IntuneCD-startupdat
 |-m, --mode|The mode in which the script is run,<br>0 = devtoprod (backup from dev -> update to prod) uses os.environ `DEV_TENANT_NAME, DEV_CLIENT_ID, DEV_CLIENT_SECRET`<br>1 = standalone (backup from prod) uses os.environ `TENANT_NAME, CLIENT_ID,CLIENT_SECRET`|
 |-a, --localauth| When this paramater is set, provide a path to a local dict file containing the following keys: `params:TENANT_NAME, CLIENT_ID, CLIENT_SECRET` when run in `standalone` mode and<br>`params:DEV_TENANT_NAME, DEV_CLIENT_ID, DEV_CLIENT_SECRET` when run in `devtoprod`|
 |-c, --certauth|When using certificate auth, the following ENV variables is required:<br><ul><li>TENANT_NAME</li><li>CLIENT_ID</li><li>THUMBPRINT</li><li>KEY_FILE</li></ul>|
-|-i, --interactive|When using interactive auth, the following ENV variables is required:<br><ul><li>TENANT_NAME</li><li>CLIENT_ID</li></ul>|
-|-u|When this parameter is set, assignments are updated for all configurations|
+|-i, --interactiveauth |When using interactive auth, the following ENV variables is required:<br><ul><li>TENANT_NAME</li><li>CLIENT_ID</li></ul>|
+|-u, --update-assignments|When this parameter is set, assignments are updated for all configurations|
 |-r, --report|When this parameter is set, no updates are pushed to Intune but the change summary is pushed to the frontend|
 |-e, --exclude|List of objects to exclude from the update, separated by space. Available options are: <ul><li>AppConfigurations</li><li>AppProtection</li><li>Compliance</li><li>NotificationTemplate</li><li>Profiles</li>GPOConfigurations</li><li>AppleEnrollmentProfile</li><li>WindowsEnrollmentProfile</li><li>EnrollmentStatusPage</li><li>Filters</li><li>Intents</li><li>ProactiveRemediation</li><li>PowershellScripts</li><li>ShellScripts</li><li>ConfigurationPolicies</li><li>ConditionalAccess</li>EnrollmentConfigurations</li><li>DeviceManagementSettings</li><li>CustomAttributes</li><li>DeviceCategories</li><li>Roles</li><li>ScopeTags</li><li>DeviceCompliancePolicies</li><li>ComplianceScripts</li><li>ReusablePolicySettings</li><li>entraAuthenticationFlowsPolicy</li><li>entraAuthenticationMethods</li><li>entraAuthorizationPolicy</li><li>entraB2BPolicy</li><li>entraDeviceRegistrationPolicy</li><li>entraExternalIdentitiesPolicy</li><li>entraGroupSettings</li><li>entraRoamingSettings</li><li>entraSecurityDefaults</li><li>entraSSPR</li><li>entraAuthenticationMethodsConfigurations</li><li>entraDomains</li></ul>|
 |-g, --create-groups|When this parameter is set, groups are created if they do not exist|
@@ -17,7 +17,7 @@ List of available arguments that can be passed when running `IntuneCD-startupdat
 |--entraupdate|When this parameter is set, the script will also update Entra configurations|
 |--scopes|The scopes to use when obtaining an access token interactively separated by space. Only used when using interactive auth. Default is:<br> <ul><li>DeviceManagementApps.ReadWrite.All</li><li>DeviceManagementConfiguration.ReadWrite.All</li><li>DeviceManagementManagedDevices.Read.All</li><li>DeviceManagementServiceConfig.ReadWrite.All</li><li>DeviceManagementRBAC.ReadWrite.All</li><li>Group.Read.All</li><li>Policy.ReadWrite.ConditionalAccess</li><li>Policy.Read.All</li></ul>|
 |-v, --verbose|Prints verbose output|
-|--token|The authentication token to use for the update if not using an app registration|
+|-t, --token|The authentication token to use for the update if not using an app registration|
 |--exit-on-error|When this parameter is set, IntuneCD will exit on error|
 |--max-workers|Maximum number of concurrent threads when updating, default is 10|
 
